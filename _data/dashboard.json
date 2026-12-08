@@ -1,20 +1,20 @@
 {
-  "last_updated": "07 Dec 2026 06:03 GMT",
+  "last_updated": "08 Dec 2026 01:12 GMT",
   "forms": {
     "organisations": "94",
-    "forms_published": "750",
-    "submissions_processed": "989,414"
+    "forms_published": "767",
+    "submissions_processed": "1,001,066"
   },
   "notify": {
     "messages_total": "14.1 billion",
     "messages_within_10s": "100.00%",
-    "organisations": "1,781",
-    "services": "13,180"
+    "organisations": "1,782",
+    "services": "13,195"
   },
   "pay": {
     "total_value": "10.3 billion",
-    "payment_volume": "152.2 million",
-    "organisations": "654",
-    "services": "1,822"
+    "payment_volume": "152.7 million",
+    "organisations": "655",
+    "services": "1,826"
   }
 }
